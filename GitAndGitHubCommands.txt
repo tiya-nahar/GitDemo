@@ -1,0 +1,32 @@
+Git >> version control
+V1
+V2
+V3
+New v4
+
+>> It is distributed (on cloud)
+>> Collaboration
+>> Tracking  
+>> Recovery
+
+Open Command Prompt/Powershell :
+
+Paste the below command:
+>> winget install --id Git.Git -e --source winget
+
+Github
+BigBucket
+GitLabs 
+GitPod
+
+>> For 1st time you need to configure github in our system
+
+>> git config --global user.name "tiya-nahar "
+
+Mandatory Commands:
+>> git init
+>> git remote add origin https://github.com/tiya-nahar/GitDemo.git
+>> git pull origin main(you will see ki vs code me yeh dono file dikhne lag gyi hai)
+
+>> git status(to check the status of the file)
+>> git add .(to add the file)
