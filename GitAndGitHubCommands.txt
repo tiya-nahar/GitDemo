@@ -29,4 +29,12 @@ Mandatory Commands:
 >> git pull origin main(you will see ki vs code me yeh dono file dikhne lag gyi hai)
 
 >> git status(to check the status of the file)
+
 >> git add .(to add the file)
+>> git status
+>> git commit -m "Commit Message"
+>> git push 
+>> git push origin main
+
+create a new branch
+>> git checkout -b "branch name"
